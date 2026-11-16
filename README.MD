@@ -10,11 +10,14 @@
 6. Hadoop (Almacenamiento Distribuido)
 7. Hive (SQL)
 8. Spark
-9. Pyspark (Lenguage Spark + Python)
-10. Databricks (Procesamiento en Nube)
-11. Jenkis (CI/CD)
-12. Aparche Airflow (Orquestacion)
-13. SSH (Conexión remota)
+9. Mongo DB (Base de datos no relacional)
+    -Mongo DB local
+    -Mongo DB Atlas
+10. Pyspark (Lenguage Spark + Python)
+11. Databricks (Procesamiento en Nube)
+12. Jenkis (CI/CD)
+13. Apache Airflow (Orquestacion)
+14. SSH (Conexión remota)
 
 ### Metodologías
 
