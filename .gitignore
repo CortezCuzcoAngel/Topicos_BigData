@@ -1,0 +1,15 @@
+# Archivo de credenciales }
+.env 
+
+#Archivos entorno virtual
+venv/
+myenv/
+
+# Archivos temporales
+_pycache__/
+
+#Archivos con extensión
+*.pyc
+
+# Arrchivos carpetas
+.vs/
