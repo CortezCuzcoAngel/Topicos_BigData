@@ -7,7 +7,7 @@ Comentario de varias lineas
 # Tipo de datos
 # Enteros
 a = 25
-print(type(a))
+print(type(a)) 
 
 #Decimales
 b = 3.14

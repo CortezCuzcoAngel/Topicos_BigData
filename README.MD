@@ -11,8 +11,8 @@
 7. Hive (SQL)
 8. Spark
 9. Mongo DB (Base de datos no relacional)
-    -Mongo DB local
-    -Mongo DB Atlas
+   -Mongo DB local
+   -Mongo DB Atlas
 10. Pyspark (Lenguage Spark + Python)
 11. Databricks (Procesamiento en Nube)
 12. Jenkis (CI/CD)
@@ -23,6 +23,10 @@
 
 - Arquitectura Medallón (ELT Avansado) --> Lakahouse
 - Dama-Book
+
+## Estructura del Proyecto
+
+- Se trabaja un modelo de turismo
 
 ####
 
